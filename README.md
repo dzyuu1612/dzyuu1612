@@ -1,10 +1,13 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Nguyễn Bảo Duy — AI student at HUFLIT, working with machine learning, NLP and computer vision in Ho Chi Minh City." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png" />
+    <img src="assets/hero.gif" width="100%" alt="Duy’s AI Workshop — Nguyễn Bảo Duy, AI student at HUFLIT. An original pixel robot explores a colourful floating AI workshop." />
+  </picture>
 </p>
 
 <p align="center">
   <a href="#selected-projects">Projects</a> &nbsp; / &nbsp;
-  <a href="#tools-i-work-with">Tools</a> &nbsp; / &nbsp;
+  <a href="#tech-stack">Tech stack</a> &nbsp; / &nbsp;
   <a href="mailto:baoduynguyen1612@gmail.com">Email me</a>
 </p>
 
@@ -70,7 +73,11 @@ The app explores API integration and structured output. Portion size and image q
 
 </details>
 
-## Tools I work with
+## Tech stack
+
+<p>
+  <img src="assets/tech-stack.png" width="100%" alt="Python, PyTorch, pandas, NumPy, scikit-learn, Hugging Face, OpenCV, YOLO, CVAT, FastAPI, Gemini API, Kotlin, Jetpack Compose, SQLite, Git and Jupyter." />
+</p>
 
 | Area | Hands-on experience |
 | :--- | :--- |
@@ -85,12 +92,15 @@ More coursework includes [customer churn prediction](https://github.com/dzyuu161
 ## GitHub activity
 
 <p>
-  <img src="assets/activity.gif" width="100%" alt="Duy's actual GitHub contributions over the latest 38 weeks. A mint light moves across the calendar, with brighter cells representing more contributions." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity.png" />
+    <img src="assets/activity.gif" width="100%" alt="My contribution world — a pixel robot walks beneath Duy's real GitHub contribution calendar. The labelled colour scale shows contribution intensity." />
+  </picture>
 </p>
 
 <sub>Generated from my GitHub contribution calendar. Updated daily by GitHub Actions.</sub>
 
-## Let's work together
+## 💌 Let's work together
 
 I'm interested in preparing data, evaluating models and integrating AI into applications. I welcome feedback and enjoy learning through a concrete task.
 
