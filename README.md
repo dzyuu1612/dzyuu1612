@@ -1,69 +1,97 @@
-<h1 align="center">Hi 👋, I'm Duy</h1>
-
 <p align="center">
-  🎓 2nd-year CS student, Vietnam &nbsp;•&nbsp; 🧠 Machine Learning &nbsp;•&nbsp; 👁️ Computer Vision &nbsp;•&nbsp; 📦 Big Data &nbsp;•&nbsp; 🛠️ Software Engineering
+  <img src="assets/hero.png" width="100%" alt="Nguyễn Bảo Duy — AI student at HUFLIT, working with machine learning, NLP and computer vision in Ho Chi Minh City." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dzyuu1612&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="#selected-projects">Projects</a> &nbsp; / &nbsp;
+  <a href="#tools-i-work-with">Tools</a> &nbsp; / &nbsp;
+  <a href="mailto:baoduynguyen1612@gmail.com">Email me</a>
 </p>
 
----
+I'm **Nguyễn Bảo Duy**, a third-year Artificial Intelligence student at **HUFLIT** in Ho Chi Minh City. Python is my main language. I like working through the whole path from a dataset to a model and an application I can demonstrate.
 
-### 🚀 About Me
+My recent work includes product recommendations, vehicle detection in video, and multi-label emotion classification. I'm looking for **part-time AI opportunities in Ho Chi Minh City or remotely**.
 
-- 🎓 Sophomore, majoring in Computer Science — currently building foundations in **CV, ML, Big Data & SE**
-- 🔭 Currently building a **fullstack CRM system** ([CRM_System](https://github.com/dzyuu1612/CRM_System)) to practice real-world SE workflows
-- 👁️ Exploring **video/transition detection** with Python & OpenCV ([TransDetect-Vid](https://github.com/dzyuu1612/TransDetect-Vid))
-- 📊 Practicing classic ML on tabular data — customer churn prediction, EDA, feature engineering
-- 📱 Tinkering with **AI-powered mobile apps** (Kotlin / Flutter) as side projects
-- 🌱 Sophomore-year focus: DSA, databases & OOP as a base, while getting hands-on with **ML models, OpenCV, and Big Data tools (Spark/Hadoop)**
-- 📫 Reach me: **baoduynguyen1612@gmail.com**
+## Selected projects
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dzyuu1612/ecommerce-product-recommender"><img src="assets/recommender.png" width="100%" alt="Product Recommender — sequence ranking, FastAPI and an operations console" /></a>
+<p>A laptop-scale recommendation system with shopper events, time-aware features, PyTorch ranking, A/B routing and drift monitoring.</p>
+<p><a href="https://github.com/dzyuu1612/ecommerce-product-recommender">Explore the project ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dzyuu1612/TransDetect-Vid"><img src="assets/vision.png" width="100%" alt="TransDetect-Vid — vehicle detection with OpenCV and YOLO11n" /></a>
+<p>A video dashboard comparing classical image processing with YOLO11n vehicle detection, including frame annotations and evaluation scripts.</p>
+<p><a href="https://github.com/dzyuu1612/TransDetect-Vid">Explore the project ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dzyuu1612/goemotions-multilabel-classification"><img src="assets/emotions.png" width="100%" alt="GoEmotions — multi-label NLP, model comparison and threshold analysis" /></a>
+<p>Shared HUFLIT coursework, linked through my fork. Compare TF-IDF, zero-shot and fine-tuned Transformers, then inspect rare labels and threshold trade-offs.</p>
+<p><a href="https://github.com/dzyuu1612/goemotions-multilabel-classification">Explore the experiments ↗</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dzyuu1612/AI-calories-trackin-demo"><img src="assets/calories.png" width="100%" alt="AI Calories — a Kotlin and Jetpack Compose application using the Gemini API" /></a>
+<p>A personal Android demo connecting a food photo to Gemini, parsing structured nutrition estimates and displaying meal logs in Compose.</p>
+<p><a href="https://github.com/dzyuu1612/AI-calories-trackin-demo">Explore the application ↗</a></p>
+</td>
+</tr>
+</table>
 
-### 🛠️ Tech Stack
+<details>
+<summary><b>Follow the project pipelines</b></summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Product Recommender
 
----
+Shopper events → SQLite event log → time-aware features → PyTorch ranking → FastAPI recommendations.
 
-### 📌 Featured Projects
+The storefront and operations console let me inspect events, A/B routing and drift. This is a laptop-scale demo. Real conversion lift still needs a customer experiment. [Source and architecture](https://github.com/dzyuu1612/ecommerce-product-recommender)
 
-| Project | Description | Tech |
-|---|---|---|
-| 🖥️ **[CRM_System](https://github.com/dzyuu1612/CRM_System)** | Fullstack CRM for managing customers, case profiles, appointments, tasks & internal workflows | SE / Fullstack |
-| 🎞️ **[TransDetect-Vid](https://github.com/dzyuu1612/TransDetect-Vid)** | Detecting transitions/scenes in video | Python, OpenCV |
-| 📉 **[Telco-Customer-Churn](https://github.com/dzyuu1612/Telco-Customer-Churn-Duy-Tri)** | Predicting customer churn from telco data — EDA & classification | Python, scikit-learn |
-| 🍎 **[AI-calories-trackin-demo](https://github.com/dzyuu1612/AI-calories-trackin-demo)** | AI-assisted calorie tracking, personal vibe-coding project | Kotlin |
-| 📱 **[Calories-Tracking-App](https://github.com/dzyuu1612/Calories-Tracking-App)** | Cross-platform calorie tracking app | Flutter, Dart |
+### TransDetect-Vid
 
----
+Video → frames → classical processing or YOLO11n → boxes and labels → annotated-frame evaluation.
 
-### 📊 GitHub Stats
+The classical branch uses grayscale, histogram equalisation, filtering, Sobel edges and contours. The YOLO branch detects vehicle classes. Results depend on footage and annotation quality. [Evaluation files](https://github.com/dzyuu1612/TransDetect-Vid/tree/main/evaluation)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dzyuu1612&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dzyuu1612&layout=compact&theme=radical" alt="Top Languages" height="165"/>
+### GoEmotions
+
+English comment → tokenizer → classifier scores → validation-selected thresholds → emotion labels.
+
+Shared coursework comparing TF-IDF, BART-MNLI, BERT, RoBERTa and DistilBERT. Lower thresholds can recover rare labels and also increase false positives. [Saved experiments and CSV results](https://github.com/dzyuu1612/goemotions-multilabel-classification/tree/main/experiments/threshold_error_20261110)
+
+### AI Calories
+
+Food photo → Base64 and prompt → Gemini API → nutrition JSON → Compose meal log.
+
+The app explores API integration and structured output. Portion size and image quality affect nutrition estimates, and API availability affects the demo. [Application source and setup](https://github.com/dzyuu1612/AI-calories-trackin-demo)
+
+</details>
+
+## Tools I work with
+
+| Area | Hands-on experience |
+| :--- | :--- |
+| **Machine learning** | Python, NumPy, pandas, scikit-learn, Logistic Regression, Random Forest, HistGradientBoosting |
+| **Deep learning & NLP** | PyTorch, Hugging Face Transformers, tokenization, multi-label classification, threshold selection and error analysis |
+| **Computer vision** | OpenCV, YOLO, video processing, image annotation with CVAT |
+| **Applications** | FastAPI, Gemini API integration, JSON, Kotlin and Jetpack Compose |
+| **Also used in coursework** | C#, WinForms, basic ASP.NET, HTML and CSS |
+
+More coursework includes [customer churn prediction](https://github.com/dzyuu1612/Telco-Customer-Churn-Duy-Tri) and a [C# prediction application](https://github.com/dzyuu1612/CancerPatientPredictv2), both shared projects linked through my forks.
+
+## GitHub activity
+
+<p>
+  <img src="assets/activity.gif" width="100%" alt="Duy's actual GitHub contributions over the latest 38 weeks. A mint light moves across the calendar, with brighter cells representing more contributions." />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dzyuu1612&theme=radical" alt="GitHub Streak"/>
-</p>
+<sub>Generated from my GitHub contribution calendar. Updated daily by GitHub Actions.</sub>
 
----
+## Let's work together
 
-<p align="center">
-  <i>⭐️ Thanks for visiting my profile — always open to connect on ML/CV/Big Data projects!</i>
-</p>
+I'm interested in preparing data, evaluating models and integrating AI into applications. I welcome feedback and enjoy learning through a concrete task.
+
+**[baoduynguyen1612@gmail.com](mailto:baoduynguyen1612@gmail.com)** &nbsp; · &nbsp; [My repositories](https://github.com/dzyuu1612?tab=repositories)
