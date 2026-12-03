@@ -186,7 +186,7 @@ def fetch_profile():
     if not token:
         raise RuntimeError('GH_TOKEN is required for verified GitHub statistics.')
     query='''query($login:String!){user(login:$login){
-      repositories(privacy:PUBLIC){totalCount}
+      repositories(privacy:PUBLIC,ownerAffiliations:[OWNER]){totalCount}
       contributionsCollection{contributionCalendar{weeks{contributionDays{
         date contributionCount contributionLevel
       }}}}
